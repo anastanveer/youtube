@@ -23,10 +23,27 @@ export function getDashboard(days) {
   return request(`/api/dashboard?days=${days}`);
 }
 
+export function getYouTubeDashboard() {
+  return request('/api/youtube-dashboard');
+}
+
+export function updateYouTubeDashboard(payload) {
+  return request('/api/youtube-dashboard', {
+    method: 'PUT',
+    body: JSON.stringify(payload),
+  });
+}
+
 export function updateSettings(payload) {
   return request('/api/settings', {
     method: 'PUT',
     body: JSON.stringify(payload),
+  });
+}
+
+export function applyScenario(slug) {
+  return request(`/api/scenarios/${slug}`, {
+    method: 'POST',
   });
 }
 

@@ -2,6 +2,15 @@ import React from 'react';
 import DashboardCard from './DashboardCard';
 import { formatCurrency } from '../utils/formatters';
 
+function getDaysFromRangeLabel(label) {
+  return Number(label.match(/\d+/)?.[0] || 30);
+}
+
+function getBarWidth(value, scaleMax) {
+  const normalized = Math.sqrt(Math.max(0, value)) / Math.sqrt(scaleMax);
+  return Math.max(18, Math.min(78, normalized * 78));
+}
+
 export default function ProfitLossCard({
   revenue,
   expenses,
@@ -10,18 +19,21 @@ export default function ProfitLossCard({
   dateRangeOptions,
   onDateRangeChange,
 }) {
+  const days = getDaysFromRangeLabel(dateRange);
+  // Keep a stable scale so bars visibly respond when the date filter changes.
+  const scaleMax = Math.max(250000, revenue, expenses, profit);
   const bars = [
     {
       label: 'Revenue',
       value: revenue,
       color: '#53b700',
-      width: 78,
+      width: getBarWidth(revenue, scaleMax),
     },
     {
       label: 'Expenses',
       value: expenses,
       color: '#1bb7c9',
-      width: 36,
+      width: getBarWidth(expenses, scaleMax),
     },
   ];
 
@@ -46,7 +58,7 @@ export default function ProfitLossCard({
       <p className="text-[42px] font-semibold leading-none text-slate-800">
         {formatCurrency(profit)}
       </p>
-      <p className="mt-1 text-[15px] text-slate-500">Net income for last 30 days</p>
+      <p className="mt-1 text-[15px] text-slate-500">Net income for last {days} days</p>
 
       <div className="mt-4 inline-flex items-center gap-2 rounded-sm bg-[#eff6fb] px-2.5 py-2 text-[12px] text-slate-600">
         <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#1b92d1] text-[10px] font-semibold text-white">

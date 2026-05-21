@@ -1,0 +1,22 @@
+Upload these items to quickbook.anastanveer.com:
+dist/
+server/
+package.json
+package-lock.json
+
+Then run NPM install in cPanel Node.js app and restart the app.
+
+Scenario links:
+/?scenario=sarah-launch-boutique-real-estate-spas
+/?scenario=david-launch-contractors-roofing-hvac
+/?scenario=elena-operator-education-niche-swap
+/?scenario=michael-operator-mortgage-warm-network
+/?scenario=wei-flagship-regtech-compliance-saas
+/?scenario=jessica-flagship-industrial-hvac
+/?scenario=carlos-dominion-medical-industrial-brands
+/?scenario=emily-dominion-legal-portfolio
+/?scenario=launch-local-service-variation
+/?scenario=operator-education-real-estate-variation
+/?scenario=flagship-industrial-b2b-variation
+/?scenario=dominion-two-brand-variation
+/?scenario=cross-brand-operator-overview

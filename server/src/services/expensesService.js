@@ -32,9 +32,24 @@ export async function listExpenses(days) {
     grouped.set(item.category, existing);
   });
 
-  const categories = [...grouped.values()]
-    .sort((left, right) => right.value - left.value)
-    .slice(0, 3);
+  const sortedCategories = [...grouped.values()].sort((left, right) => right.value - left.value);
+  const topCategories = sortedCategories.slice(0, 3);
+  const otherTotal = sortedCategories
+    .slice(3)
+    .reduce((sum, category) => sum + Number(category.value), 0);
+
+  const categories =
+    otherTotal > 0
+      ? [
+          ...topCategories,
+          {
+            name: 'Other',
+            note: 'All other expense categories',
+            color: '#6f7f96',
+            value: otherTotal,
+          },
+        ]
+      : topCategories;
 
   return {
     items,

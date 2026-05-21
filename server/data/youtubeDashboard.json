@@ -1,0 +1,6931 @@
+{
+  "activeChannelId": "growth-ai",
+  "channels": [
+    {
+      "id": "growth-ai",
+      "channel": {
+        "name": "Growth AI Lab",
+        "handle": "@growthailab",
+        "niche": "AI growth systems and creator funnels",
+        "avatarInitials": "GA",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$6,372",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "948.9K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+3,421",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "41.8K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 1338,
+              "sponsors": 828,
+              "products": 446
+            },
+            {
+              "day": "W2",
+              "ads": 1529,
+              "sponsors": 1020,
+              "products": 510
+            },
+            {
+              "day": "W3",
+              "ads": 1402,
+              "sponsors": 1147,
+              "products": 701
+            },
+            {
+              "day": "W4",
+              "ads": 1848,
+              "sponsors": 1274,
+              "products": 828
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 322637,
+              "revenue": 573
+            },
+            {
+              "label": "Tutorials",
+              "views": 227744,
+              "revenue": 2039
+            },
+            {
+              "label": "Case studies",
+              "views": 161319,
+              "revenue": 1720
+            },
+            {
+              "label": "Reviews",
+              "views": 142340,
+              "revenue": 1274
+            },
+            {
+              "label": "Live replays",
+              "views": 94893,
+              "revenue": 765
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$11,215"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$828"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI growth systems and creator funnels Playbook",
+              "views": "170,808",
+              "revenue": "$1,211",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "147,085",
+              "revenue": "$1,032",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "123,361",
+              "revenue": "$854",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "99,638",
+              "revenue": "$675",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$20,263",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "3.02M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+10,879",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "133.0K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 4255,
+              "sponsors": 2634,
+              "products": 1418
+            },
+            {
+              "day": "W2",
+              "ads": 4863,
+              "sponsors": 3242,
+              "products": 1621
+            },
+            {
+              "day": "W3",
+              "ads": 4458,
+              "sponsors": 3647,
+              "products": 2229
+            },
+            {
+              "day": "W4",
+              "ads": 5876,
+              "sponsors": 4053,
+              "products": 2634
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1025986,
+              "revenue": 1824
+            },
+            {
+              "label": "Tutorials",
+              "views": 724226,
+              "revenue": 6484
+            },
+            {
+              "label": "Case studies",
+              "views": 512993,
+              "revenue": 5471
+            },
+            {
+              "label": "Reviews",
+              "views": 452641,
+              "revenue": 4053
+            },
+            {
+              "label": "Live replays",
+              "views": 301761,
+              "revenue": 2432
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$35,663"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$2,634"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI growth systems and creator funnels Playbook",
+              "views": "543,169",
+              "revenue": "$3,850",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "467,729",
+              "revenue": "$3,283",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "392,289",
+              "revenue": "$2,715",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "316,849",
+              "revenue": "$2,148",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$72,768",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "10.84M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+39,068",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "477.6K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 15281,
+              "sponsors": 9460,
+              "products": 5094
+            },
+            {
+              "day": "W2",
+              "ads": 17464,
+              "sponsors": 11643,
+              "products": 5821
+            },
+            {
+              "day": "W3",
+              "ads": 16009,
+              "sponsors": 13098,
+              "products": 8004
+            },
+            {
+              "day": "W4",
+              "ads": 21103,
+              "sponsors": 14554,
+              "products": 9460
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 3684517,
+              "revenue": 6549
+            },
+            {
+              "label": "Tutorials",
+              "views": 2600836,
+              "revenue": 23286
+            },
+            {
+              "label": "Case studies",
+              "views": 1842259,
+              "revenue": 19647
+            },
+            {
+              "label": "Reviews",
+              "views": 1625522,
+              "revenue": 14554
+            },
+            {
+              "label": "Live replays",
+              "views": 1083682,
+              "revenue": 8732
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$128,072"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$9,460"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI growth systems and creator funnels Playbook",
+              "views": "1,950,627",
+              "revenue": "$13,826",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,679,706",
+              "revenue": "$11,788",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,408,786",
+              "revenue": "$9,751",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,137,866",
+              "revenue": "$7,713",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 35,
+        "ctr": "6.1%",
+        "avgViewDuration": "5:48",
+        "returningViewers": "446.0K",
+        "sponsorDeals": 6,
+        "contentScore": 82
+      }
+    },
+    {
+      "id": "finance-room",
+      "channel": {
+        "name": "Finance Room Daily",
+        "handle": "@financeroom",
+        "niche": "Markets, creator finance, and portfolio explainers",
+        "avatarInitials": "FR",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$5,418",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "724.8K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+2,197",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "33.0K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 1138,
+              "sponsors": 704,
+              "products": 379
+            },
+            {
+              "day": "W2",
+              "ads": 1300,
+              "sponsors": 867,
+              "products": 433
+            },
+            {
+              "day": "W3",
+              "ads": 1192,
+              "sponsors": 975,
+              "products": 596
+            },
+            {
+              "day": "W4",
+              "ads": 1571,
+              "sponsors": 1084,
+              "products": 704
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 246437,
+              "revenue": 488
+            },
+            {
+              "label": "Tutorials",
+              "views": 173956,
+              "revenue": 1734
+            },
+            {
+              "label": "Case studies",
+              "views": 123219,
+              "revenue": 1463
+            },
+            {
+              "label": "Reviews",
+              "views": 108722,
+              "revenue": 1084
+            },
+            {
+              "label": "Live replays",
+              "views": 72482,
+              "revenue": 650
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$9,536"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$704"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Markets Playbook",
+              "views": "130,467",
+              "revenue": "$1,029",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "112,346",
+              "revenue": "$878",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "94,226",
+              "revenue": "$726",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "76,106",
+              "revenue": "$574",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$17,229",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "2.30M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+6,986",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "104.8K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 3618,
+              "sponsors": 2240,
+              "products": 1206
+            },
+            {
+              "day": "W2",
+              "ads": 4135,
+              "sponsors": 2757,
+              "products": 1378
+            },
+            {
+              "day": "W3",
+              "ads": 3790,
+              "sponsors": 3101,
+              "products": 1895
+            },
+            {
+              "day": "W4",
+              "ads": 4996,
+              "sponsors": 3446,
+              "products": 2240
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 783671,
+              "revenue": 1551
+            },
+            {
+              "label": "Tutorials",
+              "views": 553180,
+              "revenue": 5513
+            },
+            {
+              "label": "Case studies",
+              "views": 391836,
+              "revenue": 4652
+            },
+            {
+              "label": "Reviews",
+              "views": 345737,
+              "revenue": 3446
+            },
+            {
+              "label": "Live replays",
+              "views": 230492,
+              "revenue": 2067
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$30,323"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$2,240"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Markets Playbook",
+              "views": "414,885",
+              "revenue": "$3,274",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "357,262",
+              "revenue": "$2,791",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "299,639",
+              "revenue": "$2,309",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "242,016",
+              "revenue": "$1,826",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$61,874",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "8.28M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+25,090",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "376.4K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 12994,
+              "sponsors": 8044,
+              "products": 4331
+            },
+            {
+              "day": "W2",
+              "ads": 14850,
+              "sponsors": 9900,
+              "products": 4950
+            },
+            {
+              "day": "W3",
+              "ads": 13612,
+              "sponsors": 11137,
+              "products": 6806
+            },
+            {
+              "day": "W4",
+              "ads": 17943,
+              "sponsors": 12375,
+              "products": 8044
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 2814316,
+              "revenue": 5569
+            },
+            {
+              "label": "Tutorials",
+              "views": 1986576,
+              "revenue": 19800
+            },
+            {
+              "label": "Case studies",
+              "views": 1407158,
+              "revenue": 16706
+            },
+            {
+              "label": "Reviews",
+              "views": 1241610,
+              "revenue": 12375
+            },
+            {
+              "label": "Live replays",
+              "views": 827740,
+              "revenue": 7425
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$108,898"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$8,044"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Markets Playbook",
+              "views": "1,489,932",
+              "revenue": "$11,756",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,282,997",
+              "revenue": "$10,024",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,076,062",
+              "revenue": "$8,291",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "869,127",
+              "revenue": "$6,559",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 30,
+        "ctr": "7.9%",
+        "avgViewDuration": "5:33",
+        "returningViewers": "340.7K",
+        "sponsorDeals": 14,
+        "contentScore": 82
+      }
+    },
+    {
+      "id": "build-mode",
+      "channel": {
+        "name": "Build Mode Media",
+        "handle": "@buildmode",
+        "niche": "Startup builds, SaaS teardown, and founder ops",
+        "avatarInitials": "BM",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$11,846",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.29M",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+5,832",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "68.3K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2488,
+              "sponsors": 1540,
+              "products": 829
+            },
+            {
+              "day": "W2",
+              "ads": 2843,
+              "sponsors": 1895,
+              "products": 948
+            },
+            {
+              "day": "W3",
+              "ads": 2606,
+              "sponsors": 2132,
+              "products": 1303
+            },
+            {
+              "day": "W4",
+              "ads": 3435,
+              "sponsors": 2369,
+              "products": 1540
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 437729,
+              "revenue": 1066
+            },
+            {
+              "label": "Tutorials",
+              "views": 308985,
+              "revenue": 3791
+            },
+            {
+              "label": "Case studies",
+              "views": 218865,
+              "revenue": 3198
+            },
+            {
+              "label": "Reviews",
+              "views": 193116,
+              "revenue": 2369
+            },
+            {
+              "label": "Live replays",
+              "views": 128744,
+              "revenue": 1422
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$20,849"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,540"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Startup builds Playbook",
+              "views": "231,739",
+              "revenue": "$2,251",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "199,553",
+              "revenue": "$1,919",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "167,367",
+              "revenue": "$1,587",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "135,181",
+              "revenue": "$1,256",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$37,670",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "4.09M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+18,546",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "217.1K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 7911,
+              "sponsors": 4897,
+              "products": 2637
+            },
+            {
+              "day": "W2",
+              "ads": 9041,
+              "sponsors": 6027,
+              "products": 3014
+            },
+            {
+              "day": "W3",
+              "ads": 8287,
+              "sponsors": 6781,
+              "products": 4144
+            },
+            {
+              "day": "W4",
+              "ads": 10924,
+              "sponsors": 7534,
+              "products": 4897
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1391979,
+              "revenue": 3390
+            },
+            {
+              "label": "Tutorials",
+              "views": 982573,
+              "revenue": 12054
+            },
+            {
+              "label": "Case studies",
+              "views": 695990,
+              "revenue": 10171
+            },
+            {
+              "label": "Reviews",
+              "views": 614108,
+              "revenue": 7534
+            },
+            {
+              "label": "Live replays",
+              "views": 409406,
+              "revenue": 4520
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$66,299"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$4,897"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Startup builds Playbook",
+              "views": "736,930",
+              "revenue": "$7,157",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "634,579",
+              "revenue": "$6,103",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "532,227",
+              "revenue": "$5,048",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "429,876",
+              "revenue": "$3,993",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$135,281",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "14.70M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+66,601",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "779.7K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 28409,
+              "sponsors": 17587,
+              "products": 9470
+            },
+            {
+              "day": "W2",
+              "ads": 32467,
+              "sponsors": 21645,
+              "products": 10822
+            },
+            {
+              "day": "W3",
+              "ads": 29762,
+              "sponsors": 24351,
+              "products": 14881
+            },
+            {
+              "day": "W4",
+              "ads": 39231,
+              "sponsors": 27056,
+              "products": 17587
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 4998868,
+              "revenue": 12175
+            },
+            {
+              "label": "Tutorials",
+              "views": 3528613,
+              "revenue": 43290
+            },
+            {
+              "label": "Case studies",
+              "views": 2499434,
+              "revenue": 36526
+            },
+            {
+              "label": "Reviews",
+              "views": 2205383,
+              "revenue": 27056
+            },
+            {
+              "label": "Live replays",
+              "views": 1470255,
+              "revenue": 16234
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$238,095"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$17,587"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Startup builds Playbook",
+              "views": "2,646,460",
+              "revenue": "$25,703",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "2,278,896",
+              "revenue": "$21,916",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,911,332",
+              "revenue": "$18,128",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,543,768",
+              "revenue": "$14,340",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 31,
+        "ctr": "8.1%",
+        "avgViewDuration": "6:41",
+        "returningViewers": "605.1K",
+        "sponsorDeals": 7,
+        "contentScore": 79
+      }
+    },
+    {
+      "id": "studio-ops",
+      "channel": {
+        "name": "Studio Ops Weekly",
+        "handle": "@studioops",
+        "niche": "Agency operations, dashboards, and client systems",
+        "avatarInitials": "SO",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$4,629",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "615.3K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+1,844",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "27.4K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 972,
+              "sponsors": 602,
+              "products": 324
+            },
+            {
+              "day": "W2",
+              "ads": 1111,
+              "sponsors": 741,
+              "products": 370
+            },
+            {
+              "day": "W3",
+              "ads": 1018,
+              "sponsors": 833,
+              "products": 509
+            },
+            {
+              "day": "W4",
+              "ads": 1342,
+              "sponsors": 926,
+              "products": 602
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 209197,
+              "revenue": 417
+            },
+            {
+              "label": "Tutorials",
+              "views": 147668,
+              "revenue": 1481
+            },
+            {
+              "label": "Case studies",
+              "views": 104598,
+              "revenue": 1250
+            },
+            {
+              "label": "Reviews",
+              "views": 92293,
+              "revenue": 926
+            },
+            {
+              "label": "Live replays",
+              "views": 61528,
+              "revenue": 555
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$8,147"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$602"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Agency operations Playbook",
+              "views": "110,751",
+              "revenue": "$880",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "95,369",
+              "revenue": "$750",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "79,987",
+              "revenue": "$620",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "64,605",
+              "revenue": "$491",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$14,720",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.96M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+5,864",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "87.2K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 3091,
+              "sponsors": 1914,
+              "products": 1030
+            },
+            {
+              "day": "W2",
+              "ads": 3533,
+              "sponsors": 2355,
+              "products": 1178
+            },
+            {
+              "day": "W3",
+              "ads": 3238,
+              "sponsors": 2650,
+              "products": 1619
+            },
+            {
+              "day": "W4",
+              "ads": 4269,
+              "sponsors": 2944,
+              "products": 1914
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 665245,
+              "revenue": 1325
+            },
+            {
+              "label": "Tutorials",
+              "views": 469585,
+              "revenue": 4710
+            },
+            {
+              "label": "Case studies",
+              "views": 332623,
+              "revenue": 3974
+            },
+            {
+              "label": "Reviews",
+              "views": 293490,
+              "revenue": 2944
+            },
+            {
+              "label": "Live replays",
+              "views": 195660,
+              "revenue": 1766
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$25,907"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,914"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Agency operations Playbook",
+              "views": "352,189",
+              "revenue": "$2,797",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "303,273",
+              "revenue": "$2,385",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "254,358",
+              "revenue": "$1,972",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "205,443",
+              "revenue": "$1,560",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$52,863",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "7.03M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+21,058",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "313.1K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 11101,
+              "sponsors": 6872,
+              "products": 3700
+            },
+            {
+              "day": "W2",
+              "ads": 12687,
+              "sponsors": 8458,
+              "products": 4229
+            },
+            {
+              "day": "W3",
+              "ads": 11630,
+              "sponsors": 9515,
+              "products": 5815
+            },
+            {
+              "day": "W4",
+              "ads": 15330,
+              "sponsors": 10573,
+              "products": 6872
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 2389025,
+              "revenue": 4758
+            },
+            {
+              "label": "Tutorials",
+              "views": 1686370,
+              "revenue": 16916
+            },
+            {
+              "label": "Case studies",
+              "views": 1194512,
+              "revenue": 14273
+            },
+            {
+              "label": "Reviews",
+              "views": 1053981,
+              "revenue": 10573
+            },
+            {
+              "label": "Live replays",
+              "views": 702654,
+              "revenue": 6344
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$93,039"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$6,872"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Agency operations Playbook",
+              "views": "1,264,778",
+              "revenue": "$10,044",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,089,114",
+              "revenue": "$8,564",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "913,451",
+              "revenue": "$7,084",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "737,787",
+              "revenue": "$5,603",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 22,
+        "ctr": "7.3%",
+        "avgViewDuration": "6:31",
+        "returningViewers": "289.2K",
+        "sponsorDeals": 5,
+        "contentScore": 86
+      }
+    },
+    {
+      "id": "code-signal",
+      "channel": {
+        "name": "Code Signal AI",
+        "handle": "@codesignalai",
+        "niche": "AI tools, automation tutorials, and developer workflows",
+        "avatarInitials": "CS",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$14,263",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.58M",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+7,128",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "75.6K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2995,
+              "sponsors": 1854,
+              "products": 998
+            },
+            {
+              "day": "W2",
+              "ads": 3423,
+              "sponsors": 2282,
+              "products": 1141
+            },
+            {
+              "day": "W3",
+              "ads": 3138,
+              "sponsors": 2567,
+              "products": 1569
+            },
+            {
+              "day": "W4",
+              "ads": 4136,
+              "sponsors": 2853,
+              "products": 1854
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 536930,
+              "revenue": 1284
+            },
+            {
+              "label": "Tutorials",
+              "views": 379009,
+              "revenue": 4564
+            },
+            {
+              "label": "Case studies",
+              "views": 268465,
+              "revenue": 3851
+            },
+            {
+              "label": "Reviews",
+              "views": 236881,
+              "revenue": 2853
+            },
+            {
+              "label": "Live replays",
+              "views": 157921,
+              "revenue": 1712
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$25,103"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,854"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI tools Playbook",
+              "views": "284,257",
+              "revenue": "$2,710",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "244,777",
+              "revenue": "$2,311",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "205,297",
+              "revenue": "$1,911",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "165,817",
+              "revenue": "$1,512",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$45,356",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "5.02M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+22,667",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "240.5K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 9525,
+              "sponsors": 5896,
+              "products": 3175
+            },
+            {
+              "day": "W2",
+              "ads": 10885,
+              "sponsors": 7257,
+              "products": 3628
+            },
+            {
+              "day": "W3",
+              "ads": 9978,
+              "sponsors": 8164,
+              "products": 4989
+            },
+            {
+              "day": "W4",
+              "ads": 13153,
+              "sponsors": 9071,
+              "products": 5896
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1707438,
+              "revenue": 4082
+            },
+            {
+              "label": "Tutorials",
+              "views": 1205250,
+              "revenue": 14514
+            },
+            {
+              "label": "Case studies",
+              "views": 853719,
+              "revenue": 12246
+            },
+            {
+              "label": "Reviews",
+              "views": 753281,
+              "revenue": 9071
+            },
+            {
+              "label": "Live replays",
+              "views": 502188,
+              "revenue": 5443
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$79,827"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$5,896"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI tools Playbook",
+              "views": "903,938",
+              "revenue": "$8,618",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "778,391",
+              "revenue": "$7,348",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "652,844",
+              "revenue": "$6,078",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "527,297",
+              "revenue": "$4,808",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$162,883",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "18.03M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+81,402",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "863.9K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 34205,
+              "sponsors": 21175,
+              "products": 11402
+            },
+            {
+              "day": "W2",
+              "ads": 39092,
+              "sponsors": 26061,
+              "products": 13031
+            },
+            {
+              "day": "W3",
+              "ads": 35834,
+              "sponsors": 29319,
+              "products": 17917
+            },
+            {
+              "day": "W4",
+              "ads": 47236,
+              "sponsors": 32577,
+              "products": 21175
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 6131741,
+              "revenue": 14659
+            },
+            {
+              "label": "Tutorials",
+              "views": 4328288,
+              "revenue": 52123
+            },
+            {
+              "label": "Case studies",
+              "views": 3065871,
+              "revenue": 43978
+            },
+            {
+              "label": "Reviews",
+              "views": 2705180,
+              "revenue": 32577
+            },
+            {
+              "label": "Live replays",
+              "views": 1803453,
+              "revenue": 19546
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$286,674"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$21,175"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "AI tools Playbook",
+              "views": "3,246,216",
+              "revenue": "$30,948",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "2,795,353",
+              "revenue": "$26,387",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "2,344,489",
+              "revenue": "$21,826",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,893,626",
+              "revenue": "$17,266",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 39,
+        "ctr": "6.8%",
+        "avgViewDuration": "7:50",
+        "returningViewers": "742.2K",
+        "sponsorDeals": 6,
+        "contentScore": 83
+      }
+    },
+    {
+      "id": "creator-stack",
+      "channel": {
+        "name": "Creator Stack Pro",
+        "handle": "@creatorstackpro",
+        "niche": "Creator monetization, sponsorships, and analytics",
+        "avatarInitials": "CP",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$9,237",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.05M",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+4,916",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "53.8K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 1940,
+              "sponsors": 1201,
+              "products": 647
+            },
+            {
+              "day": "W2",
+              "ads": 2217,
+              "sponsors": 1478,
+              "products": 739
+            },
+            {
+              "day": "W3",
+              "ads": 2032,
+              "sponsors": 1663,
+              "products": 1016
+            },
+            {
+              "day": "W4",
+              "ads": 2679,
+              "sponsors": 1847,
+              "products": 1201
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 356637,
+              "revenue": 831
+            },
+            {
+              "label": "Tutorials",
+              "views": 251744,
+              "revenue": 2956
+            },
+            {
+              "label": "Case studies",
+              "views": 178318,
+              "revenue": 2494
+            },
+            {
+              "label": "Reviews",
+              "views": 157340,
+              "revenue": 1847
+            },
+            {
+              "label": "Live replays",
+              "views": 104893,
+              "revenue": 1108
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$16,257"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,201"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Creator monetization Playbook",
+              "views": "188,808",
+              "revenue": "$1,755",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "162,584",
+              "revenue": "$1,496",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "136,361",
+              "revenue": "$1,238",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "110,138",
+              "revenue": "$979",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$29,374",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "3.34M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+15,633",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "171.1K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 6169,
+              "sponsors": 3819,
+              "products": 2056
+            },
+            {
+              "day": "W2",
+              "ads": 7050,
+              "sponsors": 4700,
+              "products": 2350
+            },
+            {
+              "day": "W3",
+              "ads": 6462,
+              "sponsors": 5287,
+              "products": 3231
+            },
+            {
+              "day": "W4",
+              "ads": 8518,
+              "sponsors": 5875,
+              "products": 3819
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1134105,
+              "revenue": 2644
+            },
+            {
+              "label": "Tutorials",
+              "views": 800545,
+              "revenue": 9400
+            },
+            {
+              "label": "Case studies",
+              "views": 567053,
+              "revenue": 7931
+            },
+            {
+              "label": "Reviews",
+              "views": 500341,
+              "revenue": 5875
+            },
+            {
+              "label": "Live replays",
+              "views": 333560,
+              "revenue": 3525
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$51,698"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$3,819"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Creator monetization Playbook",
+              "views": "600,409",
+              "revenue": "$5,581",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "517,019",
+              "revenue": "$4,759",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "433,629",
+              "revenue": "$3,936",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "350,238",
+              "revenue": "$3,114",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$105,487",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "11.98M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+56,141",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "614.5K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 22152,
+              "sponsors": 13713,
+              "products": 7384
+            },
+            {
+              "day": "W2",
+              "ads": 25317,
+              "sponsors": 16878,
+              "products": 8439
+            },
+            {
+              "day": "W3",
+              "ads": 23207,
+              "sponsors": 18988,
+              "products": 11604
+            },
+            {
+              "day": "W4",
+              "ads": 30591,
+              "sponsors": 21097,
+              "products": 13713
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 4072793,
+              "revenue": 9494
+            },
+            {
+              "label": "Tutorials",
+              "views": 2874913,
+              "revenue": 33756
+            },
+            {
+              "label": "Case studies",
+              "views": 2036397,
+              "revenue": 28481
+            },
+            {
+              "label": "Reviews",
+              "views": 1796820,
+              "revenue": 21097
+            },
+            {
+              "label": "Live replays",
+              "views": 1197880,
+              "revenue": 12658
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$185,657"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$13,713"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Creator monetization Playbook",
+              "views": "2,156,185",
+              "revenue": "$20,043",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,856,714",
+              "revenue": "$17,089",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,557,244",
+              "revenue": "$14,135",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,257,774",
+              "revenue": "$11,182",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 35,
+        "ctr": "6.4%",
+        "avgViewDuration": "7:22",
+        "returningViewers": "493.0K",
+        "sponsorDeals": 11,
+        "contentScore": 81
+      }
+    },
+    {
+      "id": "health-tech",
+      "channel": {
+        "name": "HealthTech Brief",
+        "handle": "@healthtechbrief",
+        "niche": "Healthcare AI, clinics, and operator case studies",
+        "avatarInitials": "HT",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$3,964",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "486.3K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+1,327",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "20.9K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 832,
+              "sponsors": 515,
+              "products": 277
+            },
+            {
+              "day": "W2",
+              "ads": 951,
+              "sponsors": 634,
+              "products": 317
+            },
+            {
+              "day": "W3",
+              "ads": 872,
+              "sponsors": 714,
+              "products": 436
+            },
+            {
+              "day": "W4",
+              "ads": 1150,
+              "sponsors": 793,
+              "products": 515
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 165348,
+              "revenue": 357
+            },
+            {
+              "label": "Tutorials",
+              "views": 116717,
+              "revenue": 1268
+            },
+            {
+              "label": "Case studies",
+              "views": 82674,
+              "revenue": 1070
+            },
+            {
+              "label": "Reviews",
+              "views": 72948,
+              "revenue": 793
+            },
+            {
+              "label": "Live replays",
+              "views": 48632,
+              "revenue": 476
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$6,977"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$515"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Healthcare AI Playbook",
+              "views": "87,537",
+              "revenue": "$753",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "75,379",
+              "revenue": "$642",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "63,221",
+              "revenue": "$531",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "51,063",
+              "revenue": "$420",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$12,606",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.55M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+4,220",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "66.3K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2647,
+              "sponsors": 1639,
+              "products": 882
+            },
+            {
+              "day": "W2",
+              "ads": 3025,
+              "sponsors": 2017,
+              "products": 1008
+            },
+            {
+              "day": "W3",
+              "ads": 2773,
+              "sponsors": 2269,
+              "products": 1387
+            },
+            {
+              "day": "W4",
+              "ads": 3656,
+              "sponsors": 2521,
+              "products": 1639
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 525808,
+              "revenue": 1135
+            },
+            {
+              "label": "Tutorials",
+              "views": 371159,
+              "revenue": 4034
+            },
+            {
+              "label": "Case studies",
+              "views": 262904,
+              "revenue": 3404
+            },
+            {
+              "label": "Reviews",
+              "views": 231974,
+              "revenue": 2521
+            },
+            {
+              "label": "Live replays",
+              "views": 154649,
+              "revenue": 1513
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$22,187"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,639"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Healthcare AI Playbook",
+              "views": "278,369",
+              "revenue": "$2,395",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "239,707",
+              "revenue": "$2,042",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "201,044",
+              "revenue": "$1,689",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "162,382",
+              "revenue": "$1,336",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$45,269",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "5.55M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+15,154",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "238.2K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 9506,
+              "sponsors": 5885,
+              "products": 3169
+            },
+            {
+              "day": "W2",
+              "ads": 10865,
+              "sponsors": 7243,
+              "products": 3622
+            },
+            {
+              "day": "W3",
+              "ads": 9959,
+              "sponsors": 8148,
+              "products": 4980
+            },
+            {
+              "day": "W4",
+              "ads": 13128,
+              "sponsors": 9054,
+              "products": 5885
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1888279,
+              "revenue": 4074
+            },
+            {
+              "label": "Tutorials",
+              "views": 1332903,
+              "revenue": 14486
+            },
+            {
+              "label": "Case studies",
+              "views": 944140,
+              "revenue": 12223
+            },
+            {
+              "label": "Reviews",
+              "views": 833064,
+              "revenue": 9054
+            },
+            {
+              "label": "Live replays",
+              "views": 555376,
+              "revenue": 5432
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$79,673"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$5,885"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Healthcare AI Playbook",
+              "views": "999,677",
+              "revenue": "$8,601",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "860,833",
+              "revenue": "$7,334",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "721,989",
+              "revenue": "$6,066",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "583,145",
+              "revenue": "$4,799",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 34,
+        "ctr": "8.3%",
+        "avgViewDuration": "5:21",
+        "returningViewers": "228.6K",
+        "sponsorDeals": 16,
+        "contentScore": 79
+      }
+    },
+    {
+      "id": "real-estate-ai",
+      "channel": {
+        "name": "Real Estate AI Desk",
+        "handle": "@reaidesk",
+        "niche": "Real estate automation, lead systems, and listings",
+        "avatarInitials": "RE",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$7,184",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "837.6K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+2,859",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "37.2K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 1509,
+              "sponsors": 934,
+              "products": 503
+            },
+            {
+              "day": "W2",
+              "ads": 1724,
+              "sponsors": 1149,
+              "products": 575
+            },
+            {
+              "day": "W3",
+              "ads": 1580,
+              "sponsors": 1293,
+              "products": 790
+            },
+            {
+              "day": "W4",
+              "ads": 2083,
+              "sponsors": 1437,
+              "products": 934
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 284798,
+              "revenue": 647
+            },
+            {
+              "label": "Tutorials",
+              "views": 201034,
+              "revenue": 2299
+            },
+            {
+              "label": "Case studies",
+              "views": 142399,
+              "revenue": 1940
+            },
+            {
+              "label": "Reviews",
+              "views": 125646,
+              "revenue": 1437
+            },
+            {
+              "label": "Live replays",
+              "views": 83764,
+              "revenue": 862
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$12,644"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$934"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Real estate automation Playbook",
+              "views": "150,776",
+              "revenue": "$1,365",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "129,835",
+              "revenue": "$1,164",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "108,893",
+              "revenue": "$963",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "87,952",
+              "revenue": "$762",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$22,845",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "2.66M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+9,092",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "118.3K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 4797,
+              "sponsors": 2970,
+              "products": 1599
+            },
+            {
+              "day": "W2",
+              "ads": 5483,
+              "sponsors": 3655,
+              "products": 1828
+            },
+            {
+              "day": "W3",
+              "ads": 5026,
+              "sponsors": 4112,
+              "products": 2513
+            },
+            {
+              "day": "W4",
+              "ads": 6625,
+              "sponsors": 4569,
+              "products": 2970
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 905659,
+              "revenue": 2056
+            },
+            {
+              "label": "Tutorials",
+              "views": 639288,
+              "revenue": 7310
+            },
+            {
+              "label": "Case studies",
+              "views": 452829,
+              "revenue": 6168
+            },
+            {
+              "label": "Reviews",
+              "views": 399555,
+              "revenue": 4569
+            },
+            {
+              "label": "Live replays",
+              "views": 266370,
+              "revenue": 2741
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$40,207"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$2,970"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Real estate automation Playbook",
+              "views": "479,466",
+              "revenue": "$4,341",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "412,874",
+              "revenue": "$3,701",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "346,281",
+              "revenue": "$3,061",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "279,689",
+              "revenue": "$2,422",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$82,041",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "9.57M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+32,650",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "424.7K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 17229,
+              "sponsors": 10665,
+              "products": 5743
+            },
+            {
+              "day": "W2",
+              "ads": 19690,
+              "sponsors": 13127,
+              "products": 6563
+            },
+            {
+              "day": "W3",
+              "ads": 18049,
+              "sponsors": 14767,
+              "products": 9025
+            },
+            {
+              "day": "W4",
+              "ads": 23792,
+              "sponsors": 16408,
+              "products": 10665
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 3252396,
+              "revenue": 7384
+            },
+            {
+              "label": "Tutorials",
+              "views": 2295809,
+              "revenue": 26253
+            },
+            {
+              "label": "Case studies",
+              "views": 1626198,
+              "revenue": 22151
+            },
+            {
+              "label": "Reviews",
+              "views": 1434881,
+              "revenue": 16408
+            },
+            {
+              "label": "Live replays",
+              "views": 956587,
+              "revenue": 9845
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$144,392"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$10,665"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Real estate automation Playbook",
+              "views": "1,721,857",
+              "revenue": "$15,588",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,482,710",
+              "revenue": "$13,291",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,243,563",
+              "revenue": "$10,993",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,004,417",
+              "revenue": "$8,696",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 25,
+        "ctr": "6.3%",
+        "avgViewDuration": "6:32",
+        "returningViewers": "393.7K",
+        "sponsorDeals": 12,
+        "contentScore": 81
+      }
+    },
+    {
+      "id": "legal-growth",
+      "channel": {
+        "name": "Legal Growth Channel",
+        "handle": "@legalgrowth",
+        "niche": "Legal ops, outreach, and client acquisition",
+        "avatarInitials": "LG",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$3,287",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "392.7K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+1,026",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "16.7K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 690,
+              "sponsors": 427,
+              "products": 230
+            },
+            {
+              "day": "W2",
+              "ads": 789,
+              "sponsors": 526,
+              "products": 263
+            },
+            {
+              "day": "W3",
+              "ads": 723,
+              "sponsors": 592,
+              "products": 362
+            },
+            {
+              "day": "W4",
+              "ads": 953,
+              "sponsors": 657,
+              "products": 427
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 133524,
+              "revenue": 296
+            },
+            {
+              "label": "Tutorials",
+              "views": 94252,
+              "revenue": 1052
+            },
+            {
+              "label": "Case studies",
+              "views": 66762,
+              "revenue": 887
+            },
+            {
+              "label": "Reviews",
+              "views": 58908,
+              "revenue": 657
+            },
+            {
+              "label": "Live replays",
+              "views": 39272,
+              "revenue": 394
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$5,785"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$427"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Legal ops Playbook",
+              "views": "70,689",
+              "revenue": "$625",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "60,871",
+              "revenue": "$532",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "51,053",
+              "revenue": "$440",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "41,235",
+              "revenue": "$348",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$10,453",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.25M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+3,263",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "53.2K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2195,
+              "sponsors": 1359,
+              "products": 732
+            },
+            {
+              "day": "W2",
+              "ads": 2509,
+              "sponsors": 1672,
+              "products": 836
+            },
+            {
+              "day": "W3",
+              "ads": 2300,
+              "sponsors": 1882,
+              "products": 1150
+            },
+            {
+              "day": "W4",
+              "ads": 3031,
+              "sponsors": 2091,
+              "products": 1359
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 424607,
+              "revenue": 941
+            },
+            {
+              "label": "Tutorials",
+              "views": 299722,
+              "revenue": 3345
+            },
+            {
+              "label": "Case studies",
+              "views": 212303,
+              "revenue": 2822
+            },
+            {
+              "label": "Reviews",
+              "views": 187326,
+              "revenue": 2091
+            },
+            {
+              "label": "Live replays",
+              "views": 124884,
+              "revenue": 1254
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$18,397"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,359"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Legal ops Playbook",
+              "views": "224,792",
+              "revenue": "$1,986",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "193,571",
+              "revenue": "$1,693",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "162,350",
+              "revenue": "$1,401",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "131,129",
+              "revenue": "$1,108",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$37,538",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "4.48M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+11,717",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "191.2K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 7883,
+              "sponsors": 4880,
+              "products": 2628
+            },
+            {
+              "day": "W2",
+              "ads": 9009,
+              "sponsors": 6006,
+              "products": 3003
+            },
+            {
+              "day": "W3",
+              "ads": 8258,
+              "sponsors": 6757,
+              "products": 4129
+            },
+            {
+              "day": "W4",
+              "ads": 10886,
+              "sponsors": 7508,
+              "products": 4880
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1524846,
+              "revenue": 3378
+            },
+            {
+              "label": "Tutorials",
+              "views": 1076362,
+              "revenue": 12012
+            },
+            {
+              "label": "Case studies",
+              "views": 762423,
+              "revenue": 10135
+            },
+            {
+              "label": "Reviews",
+              "views": 672726,
+              "revenue": 7508
+            },
+            {
+              "label": "Live replays",
+              "views": 448484,
+              "revenue": 4505
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$66,067"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$4,880"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Legal ops Playbook",
+              "views": "807,271",
+              "revenue": "$7,132",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "695,150",
+              "revenue": "$6,081",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "583,029",
+              "revenue": "$5,030",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "470,908",
+              "revenue": "$3,979",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 32,
+        "ctr": "8.1%",
+        "avgViewDuration": "6:32",
+        "returningViewers": "184.6K",
+        "sponsorDeals": 15,
+        "contentScore": 84
+      }
+    },
+    {
+      "id": "ecom-motion",
+      "channel": {
+        "name": "Ecom Motion Studio",
+        "handle": "@ecommotion",
+        "niche": "E-commerce ads, product videos, and retention",
+        "avatarInitials": "EM",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$10,652",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "1.19M",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+5,214",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "60.9K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2237,
+              "sponsors": 1385,
+              "products": 746
+            },
+            {
+              "day": "W2",
+              "ads": 2556,
+              "sponsors": 1704,
+              "products": 852
+            },
+            {
+              "day": "W3",
+              "ads": 2343,
+              "sponsors": 1917,
+              "products": 1172
+            },
+            {
+              "day": "W4",
+              "ads": 3089,
+              "sponsors": 2130,
+              "products": 1385
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 406241,
+              "revenue": 959
+            },
+            {
+              "label": "Tutorials",
+              "views": 286758,
+              "revenue": 3409
+            },
+            {
+              "label": "Case studies",
+              "views": 203120,
+              "revenue": 2876
+            },
+            {
+              "label": "Reviews",
+              "views": 179224,
+              "revenue": 2130
+            },
+            {
+              "label": "Live replays",
+              "views": 119483,
+              "revenue": 1278
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$18,748"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,385"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "E-commerce ads Playbook",
+              "views": "215,069",
+              "revenue": "$2,024",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "185,198",
+              "revenue": "$1,726",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "155,327",
+              "revenue": "$1,427",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "125,457",
+              "revenue": "$1,129",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$33,873",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "3.80M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+16,581",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "193.8K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 7113,
+              "sponsors": 4403,
+              "products": 2371
+            },
+            {
+              "day": "W2",
+              "ads": 8130,
+              "sponsors": 5420,
+              "products": 2710
+            },
+            {
+              "day": "W3",
+              "ads": 7452,
+              "sponsors": 6097,
+              "products": 3726
+            },
+            {
+              "day": "W4",
+              "ads": 9823,
+              "sponsors": 6775,
+              "products": 4403
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 1291846,
+              "revenue": 3049
+            },
+            {
+              "label": "Tutorials",
+              "views": 911891,
+              "revenue": 10839
+            },
+            {
+              "label": "Case studies",
+              "views": 645923,
+              "revenue": 9146
+            },
+            {
+              "label": "Reviews",
+              "views": 569932,
+              "revenue": 6775
+            },
+            {
+              "label": "Live replays",
+              "views": 379955,
+              "revenue": 4065
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$59,616"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$4,403"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "E-commerce ads Playbook",
+              "views": "683,918",
+              "revenue": "$6,436",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "588,930",
+              "revenue": "$5,487",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "493,941",
+              "revenue": "$4,539",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "398,952",
+              "revenue": "$3,591",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$121,646",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "13.64M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+59,544",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "695.9K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 25546,
+              "sponsors": 15814,
+              "products": 8515
+            },
+            {
+              "day": "W2",
+              "ads": 29195,
+              "sponsors": 19463,
+              "products": 9732
+            },
+            {
+              "day": "W3",
+              "ads": 26762,
+              "sponsors": 21896,
+              "products": 13381
+            },
+            {
+              "day": "W4",
+              "ads": 35277,
+              "sponsors": 24329,
+              "products": 15814
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 4639270,
+              "revenue": 10948
+            },
+            {
+              "label": "Tutorials",
+              "views": 3274779,
+              "revenue": 38927
+            },
+            {
+              "label": "Case studies",
+              "views": 2319635,
+              "revenue": 32844
+            },
+            {
+              "label": "Reviews",
+              "views": 2046737,
+              "revenue": 24329
+            },
+            {
+              "label": "Live replays",
+              "views": 1364491,
+              "revenue": 14598
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$214,097"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$15,814"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "E-commerce ads Playbook",
+              "views": "2,456,084",
+              "revenue": "$23,113",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "2,114,962",
+              "revenue": "$19,707",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "1,773,839",
+              "revenue": "$16,301",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "1,432,716",
+              "revenue": "$12,894",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 34,
+        "ctr": "7.5%",
+        "avgViewDuration": "6:47",
+        "returningViewers": "561.6K",
+        "sponsorDeals": 9,
+        "contentScore": 90
+      }
+    },
+    {
+      "id": "enterprise-ai",
+      "channel": {
+        "name": "Enterprise AI Review",
+        "handle": "@enterpriseaireview",
+        "niche": "Enterprise AI systems, compliance, and SaaS ops",
+        "avatarInitials": "EA",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$12,874",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "642.9K",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+1,948",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "34.9K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 2704,
+              "sponsors": 1674,
+              "products": 901
+            },
+            {
+              "day": "W2",
+              "ads": 3090,
+              "sponsors": 2060,
+              "products": 1030
+            },
+            {
+              "day": "W3",
+              "ads": 2832,
+              "sponsors": 2317,
+              "products": 1416
+            },
+            {
+              "day": "W4",
+              "ads": 3733,
+              "sponsors": 2575,
+              "products": 1674
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 218590,
+              "revenue": 1159
+            },
+            {
+              "label": "Tutorials",
+              "views": 154299,
+              "revenue": 4120
+            },
+            {
+              "label": "Case studies",
+              "views": 109295,
+              "revenue": 3476
+            },
+            {
+              "label": "Reviews",
+              "views": 96437,
+              "revenue": 2575
+            },
+            {
+              "label": "Live replays",
+              "views": 64291,
+              "revenue": 1545
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$22,658"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$1,674"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Enterprise AI systems Playbook",
+              "views": "115,724",
+              "revenue": "$2,446",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "99,652",
+              "revenue": "$2,086",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "83,579",
+              "revenue": "$1,725",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "67,506",
+              "revenue": "$1,365",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$40,939",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "2.04M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+6,195",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "110.9K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 8597,
+              "sponsors": 5322,
+              "products": 2866
+            },
+            {
+              "day": "W2",
+              "ads": 9825,
+              "sponsors": 6550,
+              "products": 3275
+            },
+            {
+              "day": "W3",
+              "ads": 9007,
+              "sponsors": 7369,
+              "products": 4503
+            },
+            {
+              "day": "W4",
+              "ads": 11872,
+              "sponsors": 8188,
+              "products": 5322
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 695117,
+              "revenue": 3685
+            },
+            {
+              "label": "Tutorials",
+              "views": 490671,
+              "revenue": 13100
+            },
+            {
+              "label": "Case studies",
+              "views": 347559,
+              "revenue": 11054
+            },
+            {
+              "label": "Reviews",
+              "views": 306669,
+              "revenue": 8188
+            },
+            {
+              "label": "Live replays",
+              "views": 204446,
+              "revenue": 4913
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$72,053"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$5,322"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Enterprise AI systems Playbook",
+              "views": "368,003",
+              "revenue": "$7,778",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "316,892",
+              "revenue": "$6,632",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "265,780",
+              "revenue": "$5,486",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "214,669",
+              "revenue": "$4,340",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$147,021",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "7.34M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+22,246",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "398.2K hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 30874,
+              "sponsors": 19113,
+              "products": 10291
+            },
+            {
+              "day": "W2",
+              "ads": 35285,
+              "sponsors": 23523,
+              "products": 11762
+            },
+            {
+              "day": "W3",
+              "ads": 32345,
+              "sponsors": 26464,
+              "products": 16172
+            },
+            {
+              "day": "W4",
+              "ads": 42636,
+              "sponsors": 29404,
+              "products": 19113
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 2496302,
+              "revenue": 13232
+            },
+            {
+              "label": "Tutorials",
+              "views": 1762096,
+              "revenue": 47047
+            },
+            {
+              "label": "Case studies",
+              "views": 1248151,
+              "revenue": 39696
+            },
+            {
+              "label": "Reviews",
+              "views": 1101310,
+              "revenue": 29404
+            },
+            {
+              "label": "Live replays",
+              "views": 734207,
+              "revenue": 17643
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$258,757"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$19,113"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Enterprise AI systems Playbook",
+              "views": "1,321,572",
+              "revenue": "$27,934",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,138,020",
+              "revenue": "$23,817",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "954,469",
+              "revenue": "$19,701",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "770,917",
+              "revenue": "$15,584",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 34,
+        "ctr": "8.3%",
+        "avgViewDuration": "7:57",
+        "returningViewers": "302.2K",
+        "sponsorDeals": 8,
+        "contentScore": 88
+      }
+    },
+    {
+      "id": "shorts-engine",
+      "channel": {
+        "name": "Shorts Engine Lab",
+        "handle": "@shortsengine",
+        "niche": "Shorts testing, hooks, and viral content systems",
+        "avatarInitials": "SE",
+        "status": "Monetized"
+      },
+      "periods": {
+        "Last 28 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$15,839",
+              "change": "+12.4%",
+              "tone": "green",
+              "data": [
+                24,
+                31,
+                29,
+                38,
+                34,
+                47,
+                52
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "2.39M",
+              "change": "+8.7%",
+              "tone": "red",
+              "data": [
+                35,
+                39,
+                44,
+                41,
+                53,
+                58,
+                64
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+10,926",
+              "change": "+6.3%",
+              "tone": "blue",
+              "data": [
+                14,
+                18,
+                23,
+                21,
+                29,
+                33,
+                38
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "88.1K hrs",
+              "change": "+10.2%",
+              "tone": "purple",
+              "data": [
+                28,
+                33,
+                31,
+                42,
+                45,
+                43,
+                55
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 3326,
+              "sponsors": 2059,
+              "products": 1109
+            },
+            {
+              "day": "W2",
+              "ads": 3801,
+              "sponsors": 2534,
+              "products": 1267
+            },
+            {
+              "day": "W3",
+              "ads": 3485,
+              "sponsors": 2851,
+              "products": 1742
+            },
+            {
+              "day": "W4",
+              "ads": 4593,
+              "sponsors": 3168,
+              "products": 2059
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 811382,
+              "revenue": 1426
+            },
+            {
+              "label": "Tutorials",
+              "views": 572740,
+              "revenue": 5068
+            },
+            {
+              "label": "Case studies",
+              "views": 405691,
+              "revenue": 4277
+            },
+            {
+              "label": "Reviews",
+              "views": 357963,
+              "revenue": 3168
+            },
+            {
+              "label": "Live replays",
+              "views": 238642,
+              "revenue": 1901
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 39
+            },
+            {
+              "name": "New viewers",
+              "value": 41
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$5.84"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$27,877"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$2,059"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Shorts testing Playbook",
+              "views": "429,555",
+              "revenue": "$3,009",
+              "retention": "57.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "369,895",
+              "revenue": "$2,566",
+              "retention": "54.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "310,234",
+              "revenue": "$2,122",
+              "retention": "52.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "250,574",
+              "revenue": "$1,679",
+              "retention": "49.5%"
+            }
+          ]
+        },
+        "Last 90 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$50,368",
+              "change": "+14.4%",
+              "tone": "green",
+              "data": [
+                26,
+                33,
+                31,
+                40,
+                36,
+                49,
+                54
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "7.59M",
+              "change": "+10.7%",
+              "tone": "red",
+              "data": [
+                37,
+                41,
+                46,
+                43,
+                55,
+                60,
+                66
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+34,745",
+              "change": "+8.3%",
+              "tone": "blue",
+              "data": [
+                16,
+                20,
+                25,
+                23,
+                31,
+                35,
+                40
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "280.3K hrs",
+              "change": "+12.2%",
+              "tone": "purple",
+              "data": [
+                30,
+                35,
+                33,
+                44,
+                47,
+                45,
+                57
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 10577,
+              "sponsors": 6548,
+              "products": 3526
+            },
+            {
+              "day": "W2",
+              "ads": 12088,
+              "sponsors": 8059,
+              "products": 4029
+            },
+            {
+              "day": "W3",
+              "ads": 11081,
+              "sponsors": 9066,
+              "products": 5540
+            },
+            {
+              "day": "W4",
+              "ads": 14607,
+              "sponsors": 10074,
+              "products": 6548
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 2580194,
+              "revenue": 4533
+            },
+            {
+              "label": "Tutorials",
+              "views": 1821313,
+              "revenue": 16118
+            },
+            {
+              "label": "Case studies",
+              "views": 1290097,
+              "revenue": 13599
+            },
+            {
+              "label": "Reviews",
+              "views": 1138321,
+              "revenue": 10074
+            },
+            {
+              "label": "Live replays",
+              "views": 758881,
+              "revenue": 6044
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 41
+            },
+            {
+              "name": "New viewers",
+              "value": 40
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$6.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$88,648"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$6,548"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Shorts testing Playbook",
+              "views": "1,365,985",
+              "revenue": "$9,570",
+              "retention": "58.0%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "1,176,265",
+              "revenue": "$8,160",
+              "retention": "55.3%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "986,545",
+              "revenue": "$6,749",
+              "retention": "52.6%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "796,825",
+              "revenue": "$5,339",
+              "retention": "49.9%"
+            }
+          ]
+        },
+        "Last 365 days": {
+          "metrics": [
+            {
+              "label": "Estimated revenue",
+              "value": "$180,881",
+              "change": "+17.4%",
+              "tone": "green",
+              "data": [
+                29,
+                36,
+                34,
+                43,
+                39,
+                52,
+                57
+              ]
+            },
+            {
+              "label": "Views",
+              "value": "27.25M",
+              "change": "+13.7%",
+              "tone": "red",
+              "data": [
+                40,
+                44,
+                49,
+                46,
+                58,
+                63,
+                69
+              ]
+            },
+            {
+              "label": "Subscribers",
+              "value": "+124,775",
+              "change": "+11.3%",
+              "tone": "blue",
+              "data": [
+                19,
+                23,
+                28,
+                26,
+                34,
+                38,
+                43
+              ]
+            },
+            {
+              "label": "Watch time",
+              "value": "1.01M hrs",
+              "change": "+15.2%",
+              "tone": "purple",
+              "data": [
+                33,
+                38,
+                36,
+                47,
+                50,
+                48,
+                60
+              ]
+            }
+          ],
+          "revenueTrend": [
+            {
+              "day": "W1",
+              "ads": 37985,
+              "sponsors": 23515,
+              "products": 12662
+            },
+            {
+              "day": "W2",
+              "ads": 43411,
+              "sponsors": 28941,
+              "products": 14470
+            },
+            {
+              "day": "W3",
+              "ads": 39794,
+              "sponsors": 32559,
+              "products": 19897
+            },
+            {
+              "day": "W4",
+              "ads": 52455,
+              "sponsors": 36176,
+              "products": 23515
+            }
+          ],
+          "performance": [
+            {
+              "label": "Shorts",
+              "views": 9265980,
+              "revenue": 16279
+            },
+            {
+              "label": "Tutorials",
+              "views": 6540692,
+              "revenue": 57882
+            },
+            {
+              "label": "Case studies",
+              "views": 4632990,
+              "revenue": 48838
+            },
+            {
+              "label": "Reviews",
+              "views": 4087932,
+              "revenue": 36176
+            },
+            {
+              "label": "Live replays",
+              "views": 2725288,
+              "revenue": 21706
+            }
+          ],
+          "audience": [
+            {
+              "name": "Returning viewers",
+              "value": 44
+            },
+            {
+              "name": "New viewers",
+              "value": 38
+            },
+            {
+              "name": "Subscribers",
+              "value": 20
+            }
+          ],
+          "monetization": [
+            {
+              "label": "AdSense RPM",
+              "value": "$7.51"
+            },
+            {
+              "label": "Sponsor pipeline",
+              "value": "$318,351"
+            },
+            {
+              "label": "Membership revenue",
+              "value": "$23,515"
+            }
+          ],
+          "topVideos": [
+            {
+              "title": "Shorts testing Playbook",
+              "views": "4,905,519",
+              "revenue": "$34,367",
+              "retention": "58.6%"
+            },
+            {
+              "title": "Revenue Breakdown Walkthrough",
+              "views": "4,224,197",
+              "revenue": "$29,303",
+              "retention": "55.9%"
+            },
+            {
+              "title": "30-Day Growth Experiment",
+              "views": "3,542,875",
+              "revenue": "$24,238",
+              "retention": "53.2%"
+            },
+            {
+              "title": "What Changed This Channel",
+              "views": "2,861,553",
+              "revenue": "$19,173",
+              "retention": "50.5%"
+            }
+          ]
+        }
+      },
+      "growth": {
+        "uploads": 19,
+        "ctr": "7.8%",
+        "avgViewDuration": "7:26",
+        "returningViewers": "1.12M",
+        "sponsorDeals": 9,
+        "contentScore": 90
+      }
+    }
+  ],
+  "channel": {
+    "name": "Growth AI Lab",
+    "handle": "@growthailab",
+    "niche": "AI growth systems and creator funnels",
+    "avatarInitials": "GA",
+    "status": "Monetized"
+  },
+  "periods": {
+    "Last 28 days": {
+      "metrics": [
+        {
+          "label": "Estimated revenue",
+          "value": "$6,372",
+          "change": "+12.4%",
+          "tone": "green",
+          "data": [
+            24,
+            31,
+            29,
+            38,
+            34,
+            47,
+            52
+          ]
+        },
+        {
+          "label": "Views",
+          "value": "948.9K",
+          "change": "+8.7%",
+          "tone": "red",
+          "data": [
+            35,
+            39,
+            44,
+            41,
+            53,
+            58,
+            64
+          ]
+        },
+        {
+          "label": "Subscribers",
+          "value": "+3,421",
+          "change": "+6.3%",
+          "tone": "blue",
+          "data": [
+            14,
+            18,
+            23,
+            21,
+            29,
+            33,
+            38
+          ]
+        },
+        {
+          "label": "Watch time",
+          "value": "41.8K hrs",
+          "change": "+10.2%",
+          "tone": "purple",
+          "data": [
+            28,
+            33,
+            31,
+            42,
+            45,
+            43,
+            55
+          ]
+        }
+      ],
+      "revenueTrend": [
+        {
+          "day": "W1",
+          "ads": 1338,
+          "sponsors": 828,
+          "products": 446
+        },
+        {
+          "day": "W2",
+          "ads": 1529,
+          "sponsors": 1020,
+          "products": 510
+        },
+        {
+          "day": "W3",
+          "ads": 1402,
+          "sponsors": 1147,
+          "products": 701
+        },
+        {
+          "day": "W4",
+          "ads": 1848,
+          "sponsors": 1274,
+          "products": 828
+        }
+      ],
+      "performance": [
+        {
+          "label": "Shorts",
+          "views": 322637,
+          "revenue": 573
+        },
+        {
+          "label": "Tutorials",
+          "views": 227744,
+          "revenue": 2039
+        },
+        {
+          "label": "Case studies",
+          "views": 161319,
+          "revenue": 1720
+        },
+        {
+          "label": "Reviews",
+          "views": 142340,
+          "revenue": 1274
+        },
+        {
+          "label": "Live replays",
+          "views": 94893,
+          "revenue": 765
+        }
+      ],
+      "audience": [
+        {
+          "name": "Returning viewers",
+          "value": 39
+        },
+        {
+          "name": "New viewers",
+          "value": 41
+        },
+        {
+          "name": "Subscribers",
+          "value": 20
+        }
+      ],
+      "monetization": [
+        {
+          "label": "AdSense RPM",
+          "value": "$5.84"
+        },
+        {
+          "label": "Sponsor pipeline",
+          "value": "$11,215"
+        },
+        {
+          "label": "Membership revenue",
+          "value": "$828"
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "AI growth systems and creator funnels Playbook",
+          "views": "170,808",
+          "revenue": "$1,211",
+          "retention": "57.6%"
+        },
+        {
+          "title": "Revenue Breakdown Walkthrough",
+          "views": "147,085",
+          "revenue": "$1,032",
+          "retention": "54.9%"
+        },
+        {
+          "title": "30-Day Growth Experiment",
+          "views": "123,361",
+          "revenue": "$854",
+          "retention": "52.2%"
+        },
+        {
+          "title": "What Changed This Channel",
+          "views": "99,638",
+          "revenue": "$675",
+          "retention": "49.5%"
+        }
+      ]
+    },
+    "Last 90 days": {
+      "metrics": [
+        {
+          "label": "Estimated revenue",
+          "value": "$20,263",
+          "change": "+14.4%",
+          "tone": "green",
+          "data": [
+            26,
+            33,
+            31,
+            40,
+            36,
+            49,
+            54
+          ]
+        },
+        {
+          "label": "Views",
+          "value": "3.02M",
+          "change": "+10.7%",
+          "tone": "red",
+          "data": [
+            37,
+            41,
+            46,
+            43,
+            55,
+            60,
+            66
+          ]
+        },
+        {
+          "label": "Subscribers",
+          "value": "+10,879",
+          "change": "+8.3%",
+          "tone": "blue",
+          "data": [
+            16,
+            20,
+            25,
+            23,
+            31,
+            35,
+            40
+          ]
+        },
+        {
+          "label": "Watch time",
+          "value": "133.0K hrs",
+          "change": "+12.2%",
+          "tone": "purple",
+          "data": [
+            30,
+            35,
+            33,
+            44,
+            47,
+            45,
+            57
+          ]
+        }
+      ],
+      "revenueTrend": [
+        {
+          "day": "W1",
+          "ads": 4255,
+          "sponsors": 2634,
+          "products": 1418
+        },
+        {
+          "day": "W2",
+          "ads": 4863,
+          "sponsors": 3242,
+          "products": 1621
+        },
+        {
+          "day": "W3",
+          "ads": 4458,
+          "sponsors": 3647,
+          "products": 2229
+        },
+        {
+          "day": "W4",
+          "ads": 5876,
+          "sponsors": 4053,
+          "products": 2634
+        }
+      ],
+      "performance": [
+        {
+          "label": "Shorts",
+          "views": 1025986,
+          "revenue": 1824
+        },
+        {
+          "label": "Tutorials",
+          "views": 724226,
+          "revenue": 6484
+        },
+        {
+          "label": "Case studies",
+          "views": 512993,
+          "revenue": 5471
+        },
+        {
+          "label": "Reviews",
+          "views": 452641,
+          "revenue": 4053
+        },
+        {
+          "label": "Live replays",
+          "views": 301761,
+          "revenue": 2432
+        }
+      ],
+      "audience": [
+        {
+          "name": "Returning viewers",
+          "value": 41
+        },
+        {
+          "name": "New viewers",
+          "value": 40
+        },
+        {
+          "name": "Subscribers",
+          "value": 20
+        }
+      ],
+      "monetization": [
+        {
+          "label": "AdSense RPM",
+          "value": "$6.51"
+        },
+        {
+          "label": "Sponsor pipeline",
+          "value": "$35,663"
+        },
+        {
+          "label": "Membership revenue",
+          "value": "$2,634"
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "AI growth systems and creator funnels Playbook",
+          "views": "543,169",
+          "revenue": "$3,850",
+          "retention": "58.0%"
+        },
+        {
+          "title": "Revenue Breakdown Walkthrough",
+          "views": "467,729",
+          "revenue": "$3,283",
+          "retention": "55.3%"
+        },
+        {
+          "title": "30-Day Growth Experiment",
+          "views": "392,289",
+          "revenue": "$2,715",
+          "retention": "52.6%"
+        },
+        {
+          "title": "What Changed This Channel",
+          "views": "316,849",
+          "revenue": "$2,148",
+          "retention": "49.9%"
+        }
+      ]
+    },
+    "Last 365 days": {
+      "metrics": [
+        {
+          "label": "Estimated revenue",
+          "value": "$72,768",
+          "change": "+17.4%",
+          "tone": "green",
+          "data": [
+            29,
+            36,
+            34,
+            43,
+            39,
+            52,
+            57
+          ]
+        },
+        {
+          "label": "Views",
+          "value": "10.84M",
+          "change": "+13.7%",
+          "tone": "red",
+          "data": [
+            40,
+            44,
+            49,
+            46,
+            58,
+            63,
+            69
+          ]
+        },
+        {
+          "label": "Subscribers",
+          "value": "+39,068",
+          "change": "+11.3%",
+          "tone": "blue",
+          "data": [
+            19,
+            23,
+            28,
+            26,
+            34,
+            38,
+            43
+          ]
+        },
+        {
+          "label": "Watch time",
+          "value": "477.6K hrs",
+          "change": "+15.2%",
+          "tone": "purple",
+          "data": [
+            33,
+            38,
+            36,
+            47,
+            50,
+            48,
+            60
+          ]
+        }
+      ],
+      "revenueTrend": [
+        {
+          "day": "W1",
+          "ads": 15281,
+          "sponsors": 9460,
+          "products": 5094
+        },
+        {
+          "day": "W2",
+          "ads": 17464,
+          "sponsors": 11643,
+          "products": 5821
+        },
+        {
+          "day": "W3",
+          "ads": 16009,
+          "sponsors": 13098,
+          "products": 8004
+        },
+        {
+          "day": "W4",
+          "ads": 21103,
+          "sponsors": 14554,
+          "products": 9460
+        }
+      ],
+      "performance": [
+        {
+          "label": "Shorts",
+          "views": 3684517,
+          "revenue": 6549
+        },
+        {
+          "label": "Tutorials",
+          "views": 2600836,
+          "revenue": 23286
+        },
+        {
+          "label": "Case studies",
+          "views": 1842259,
+          "revenue": 19647
+        },
+        {
+          "label": "Reviews",
+          "views": 1625522,
+          "revenue": 14554
+        },
+        {
+          "label": "Live replays",
+          "views": 1083682,
+          "revenue": 8732
+        }
+      ],
+      "audience": [
+        {
+          "name": "Returning viewers",
+          "value": 44
+        },
+        {
+          "name": "New viewers",
+          "value": 38
+        },
+        {
+          "name": "Subscribers",
+          "value": 20
+        }
+      ],
+      "monetization": [
+        {
+          "label": "AdSense RPM",
+          "value": "$7.51"
+        },
+        {
+          "label": "Sponsor pipeline",
+          "value": "$128,072"
+        },
+        {
+          "label": "Membership revenue",
+          "value": "$9,460"
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "AI growth systems and creator funnels Playbook",
+          "views": "1,950,627",
+          "revenue": "$13,826",
+          "retention": "58.6%"
+        },
+        {
+          "title": "Revenue Breakdown Walkthrough",
+          "views": "1,679,706",
+          "revenue": "$11,788",
+          "retention": "55.9%"
+        },
+        {
+          "title": "30-Day Growth Experiment",
+          "views": "1,408,786",
+          "revenue": "$9,751",
+          "retention": "53.2%"
+        },
+        {
+          "title": "What Changed This Channel",
+          "views": "1,137,866",
+          "revenue": "$7,713",
+          "retention": "50.5%"
+        }
+      ]
+    }
+  },
+  "growth": {
+    "uploads": 35,
+    "ctr": "6.1%",
+    "avgViewDuration": "5:48",
+    "returningViewers": "446.0K",
+    "sponsorDeals": 6,
+    "contentScore": 82
+  }
+}

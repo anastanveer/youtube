@@ -78,12 +78,14 @@ export default function SettingsPanel({
           </div>
           <div className="grid grid-cols-[160px_1fr] border-b border-slate-200 last:border-b-0">
             <div className="px-5 py-4 text-[13px] text-slate-600">Company name</div>
-            <div className="px-5 py-4 text-[13px] text-slate-700">{displayedCompanyName}</div>
+            <div className="px-5 py-4 text-[13px] text-slate-700">
+              <span className="privacy-marker inline-block">{displayedCompanyName}</span>
+            </div>
           </div>
           <div className="grid grid-cols-[160px_1fr]">
             <div className="px-5 py-4 text-[13px] text-slate-600">Logo</div>
             <div className="px-5 py-4">
-              <div className="flex h-[88px] w-[72px] items-center justify-center overflow-hidden rounded-[2px] border border-[#d4d8de] bg-white text-slate-500">
+              <div className="privacy-marker privacy-marker-box flex h-[88px] w-[72px] items-center justify-center overflow-hidden rounded-[2px] border border-[#d4d8de] bg-white text-slate-500">
                 {displayedLogo ? (
                   <img
                     src={displayedLogo}

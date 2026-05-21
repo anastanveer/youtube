@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+*.zip
+deploy-package/
 
 # Editor directories and files
 .vscode/*
