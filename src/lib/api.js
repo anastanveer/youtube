@@ -34,6 +34,13 @@ export function updateYouTubeDashboard(payload) {
   });
 }
 
+export function fetchYouTubeChannel(input) {
+  return request('/api/youtube-dashboard/fetch', {
+    method: 'POST',
+    body: JSON.stringify({ input }),
+  });
+}
+
 export function updateSettings(payload) {
   return request('/api/settings', {
     method: 'PUT',

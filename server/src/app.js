@@ -2,6 +2,7 @@ import cors from 'cors';
 import express from 'express';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { existsSync, createReadStream } from 'node:fs';
 import { dashboardRouter } from './routes/dashboardRoutes.js';
 import { salesRouter } from './routes/salesRoutes.js';
 import { expensesRouter } from './routes/expensesRoutes.js';
@@ -15,6 +16,17 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, '../..');
 const distPath = path.join(projectRoot, 'dist');
 const distIndexPath = path.join(distPath, 'index.html');
+
+const MIME_TYPES = {
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.html': 'text/html; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+};
 
 export function createApp() {
   const app = express();
@@ -35,13 +47,23 @@ export function createApp() {
   app.use('/api/scenarios', scenarioRouter);
   app.use('/api/youtube-dashboard', youtubeDashboardRouter);
 
-  app.use(express.static(distPath));
+  app.use((req, res, next) => {
+    const ext = path.extname(req.path).toLowerCase();
+    const filePath = path.join(distPath, req.path);
+    if (ext && MIME_TYPES[ext] && existsSync(filePath)) {
+      res.setHeader('Content-Type', MIME_TYPES[ext]);
+      createReadStream(filePath).pipe(res);
+      return;
+    }
+    next();
+  });
 
   app.get(/^\/(?!api(?:\/|$)).*/, (_request, response) => {
+    response.setHeader('Content-Type', 'text/html; charset=utf-8');
     response.sendFile(distIndexPath);
   });
 
-  app.use((error, _request, response) => {
+  app.use((error, _request, response, _next) => {
     console.error(error);
     response.status(500).json({
       message: error.message || 'Internal server error',
